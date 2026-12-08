@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280" width="800" height="280">
+  <rect width="800" height="280" fill="#f7ebd8"/>
+  <ellipse cx="400" cy="165" rx="190" ry="62" fill="#fffdf9" stroke="#c9b498" stroke-width="4"/>
+  <ellipse cx="400" cy="152" rx="135" ry="38" fill="#d99b43"/>
+  <ellipse cx="400" cy="140" rx="125" ry="32" fill="#e6ae56"/>
+  <rect x="382" y="124" width="36" height="18" rx="3" fill="#fff3b0" stroke="#d4a359" stroke-width="2"/>
+  <text x="400" y="254" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#7c3626" text-anchor="middle" letter-spacing="2">BREAKFAST: BUTTERMILK PANCAKES &amp; BACON</text>
+</svg>

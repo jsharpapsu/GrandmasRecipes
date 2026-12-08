@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300">
+  <rect width="900" height="300" fill="#f3e7d5"/>
+  <rect x="24" y="24" width="852" height="252" fill="none" stroke="#7c3626" stroke-width="3"/>
+  <circle cx="450" cy="135" r="68" fill="#fffdf9" stroke="#d4a359" stroke-width="4"/>
+  <path d="M415 145 Q450 175 485 145" fill="none" stroke="#7c3626" stroke-width="4"/>
+  <circle cx="432" cy="122" r="5" fill="#7c3626"/>
+  <circle cx="468" cy="122" r="5" fill="#7c3626"/>
+  <text x="450" y="242" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#5c281c" text-anchor="middle" letter-spacing="3">HANDWRITTEN FAMILY FAVORITES</text>
+</svg>

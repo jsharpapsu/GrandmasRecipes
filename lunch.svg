@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280" width="800" height="280">
+  <rect width="800" height="280" fill="#f2e4d0"/>
+  <polygon points="270,185 375,85 375,185" fill="#e2a856" stroke="#7c3626" stroke-width="3"/>
+  <polygon points="405,185 510,85 510,185" fill="#e2a856" stroke="#7c3626" stroke-width="3"/>
+  <line x1="282" y1="168" x2="368" y2="168" stroke="#f4c430" stroke-width="6"/>
+  <line x1="417" y1="168" x2="503" y2="168" stroke="#f4c430" stroke-width="6"/>
+  <text x="400" y="254" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#7c3626" text-anchor="middle" letter-spacing="2">LUNCH: SKILLET GRILLED CHEESE &amp; TOMATO SOUP</text>
+</svg>
